@@ -1,0 +1,12 @@
+/* Colors taken from the live ward-lb.org site (Hestia theme).
+   Source: --hestia-primary-color, --wp--preset--color--accent,
+   --wp--preset--color--header-gradient, and the grey/background values. */
+:root {
+  --ward-primary: #db2b92;      /* main pink accent: links, buttons, active menu */
+  --ward-header-gradient: #a80075; /* darker magenta used in header gradient */
+  --ward-text: #32373c;         /* dark body/heading text */
+  --ward-background: #bebfc3;   /* site background grey */
+  --ward-light-grey: #d2d2d2;   /* borders and dividers */
+  --ward-white: #ffffff;
+  --ward-black: #000000;
+}
